@@ -60,7 +60,7 @@ Requirements: [ddev](https://ddev.com/) (provides PHP and MariaDB), Node.js and 
 ## Production
 
 1. Create a MySQL/MariaDB database on your server and import `scripts/install.sql` (e.g. via phpMyAdmin)
-2. Copy `config.example.php` to `config.php` in the web directory the app is deployed to (next to `api.php`), and enter your database credentials. The deployment excludes this file, so it is neither overwritten nor removed.
+2. Copy `config.example.php` to `config.php` in the web directory the app is deployed to (next to `api.php`), and enter your database credentials. The deployment should exclude this file, so it is neither overwritten nor removed.
 3. Build the app and upload the content of `dist/` (including `api.php`) to the web directory
 
     ```bash
